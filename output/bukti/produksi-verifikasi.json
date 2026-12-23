@@ -1,0 +1,113 @@
+{
+  "complete": true,
+  "timestamp": "2026-12-23T05:23:01.315Z",
+  "frontend": "https://jurnal15-103022400021.vercel.app",
+  "backend": "https://jurnal15-103022400021-api.vercel.app",
+  "hosting": "Vercel frontend + Vercel NestJS backend; Neon PostgreSQL; Groq AI",
+  "loginPageStatus": 200,
+  "refreshStatus": 200,
+  "unauthenticatedStatus": 401,
+  "preflightStatus": 204,
+  "allowedOrigin": "https://jurnal15-103022400021.vercel.app",
+  "browserPreflights": [
+    {
+      "method": "OPTIONS",
+      "url": "https://jurnal15-103022400021-api.vercel.app/auth/register",
+      "status": 204,
+      "allowedOrigin": "https://jurnal15-103022400021.vercel.app"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks",
+      "status": 204,
+      "allowedOrigin": "https://jurnal15-103022400021.vercel.app"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://jurnal15-103022400021-api.vercel.app/auth/login",
+      "status": 204,
+      "allowedOrigin": "https://jurnal15-103022400021.vercel.app"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks/63eae68e-2b10-44bd-8eae-b1f7ad7ccf61",
+      "status": 204,
+      "allowedOrigin": "https://jurnal15-103022400021.vercel.app"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://jurnal15-103022400021-api.vercel.app/ai/parse-task",
+      "status": 204,
+      "allowedOrigin": "https://jurnal15-103022400021.vercel.app"
+    }
+  ],
+  "network": [
+    {
+      "method": "POST",
+      "url": "https://jurnal15-103022400021-api.vercel.app/auth/register",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "https://jurnal15-103022400021-api.vercel.app/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks",
+      "status": 201
+    },
+    {
+      "method": "PATCH",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks/63eae68e-2b10-44bd-8eae-b1f7ad7ccf61",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks/63eae68e-2b10-44bd-8eae-b1f7ad7ccf61",
+      "status": 204
+    },
+    {
+      "method": "POST",
+      "url": "https://jurnal15-103022400021-api.vercel.app/ai/parse-task",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "url": "https://jurnal15-103022400021-api.vercel.app/tasks",
+      "status": 201
+    }
+  ],
+  "errors": [],
+  "ai": {
+    "input": "Besok saya harus menyelesaikan laporan Jurnal Modul 15, prioritas tinggi.",
+    "status": 201,
+    "result": {
+      "title": "Menyelesaikan laporan Jurnal Modul 15",
+      "dueDate": "2026-12-24T00:00:00.000Z",
+      "priority": "high"
+    },
+    "formPopulated": true
+  },
+  "storedProofTask": {
+    "id": "0815cbb1-18b0-41ac-a8c9-34bbd6513d30",
+    "title": "Menyelesaikan laporan Jurnal Modul 15",
+    "description": null,
+    "dueDate": "2026-12-24T00:00:00.000Z",
+    "priority": "high",
+    "done": false,
+    "createdAt": "2026-12-23T05:23:00.543Z",
+    "updatedAt": "2026-12-23T05:23:00.543Z"
+  },
+  "note": "One task created through production UI remains in Neon as evidence; temporary account and CRUD test task are cleaned up."
+}

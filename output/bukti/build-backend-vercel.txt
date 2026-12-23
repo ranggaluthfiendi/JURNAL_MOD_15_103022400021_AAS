@@ -1,0 +1,7 @@
+> prisma generate
+> prisma generate && nest build
+> prisma migrate deploy
+4 migrations found in prisma/migrations
+No pending migrations to apply.
+Build Completed in /vercel/output [31s]
+Deployment completed

@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-23T05:21:34.117Z",
+  "frontend": "https://jurnal15-103022400021.vercel.app/login",
+  "backend": "https://jurnal15-103022400021-api.vercel.app",
+  "errors": [
+    "Access to fetch at 'https://jurnal15-103022400021-api.vercel.app/auth/login' from origin 'https://jurnal15-103022400021.vercel.app' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:5173' that is not equal to the supplied origin. Have the server send the header with a valid value.",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "preflightStatus": 204,
+  "allowedOrigin": "http://localhost:5173"
+}

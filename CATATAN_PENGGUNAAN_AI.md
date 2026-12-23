@@ -21,6 +21,9 @@ AI yang digunakan: Codex, untuk membantu membaca instruksi, menyiapkan konfigura
 - Preflight lokal OPTIONS mengembalikan 204 dengan origin yang sesuai.
 - Frontend Vercel berhasil dibuka pada `/login` dan tetap 200 setelah refresh; koneksi menggunakan TLS 1.3.
 - Fitur AI diuji melalui browser lokal menggunakan API Groq sungguhan: POST /ai/parse-task menghasilkan 201 dan mengisi form dengan judul, tenggat, dan prioritas hasil parsing.
-- Deployment backend Render masih menunggu verifikasi pembayaran akun Render (respons 402 walaupun paket Free dipilih). Hasil lokal tidak dinyatakan sebagai bukti end-to-end produksi.
+- Pengguna mencoba dua kartu untuk verifikasi Render dan keduanya gagal. Screenshot yang dilampirkan memperlihatkan pesan "Your card does not support this type of purchase." Backend akhirnya dideploy ke Vercel sesuai pilihan pengguna.
+- Pengujian browser produksi Vercel berhasil register 201, login 200, membaca task 200, menambah task 201, menandai selesai 200, menghapus task 204, dan memproses AI 201.
+- Error CORS awal direkam sebelum perbaikan. Setelah CORS_ORIGIN sesuai URL frontend dan backend dideploy ulang, preflight browser OPTIONS menghasilkan 204 dengan header origin yang benar.
+- Task bukti dari aplikasi produksi masih tersimpan di Neon. Pemeriksaan produksi pada output/bukti/produksi-verifikasi.json memakai API sungguhan, bukan mock.
 
 Referensi pemeriksaan: https://www.prisma.io/docs/orm/v7/reference/prisma-config-reference dan https://neon.com/docs/connect/connection-pooling.
