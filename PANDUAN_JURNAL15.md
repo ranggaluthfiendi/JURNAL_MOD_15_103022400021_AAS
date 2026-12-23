@@ -8,12 +8,17 @@
 - Prisma 7: migrasi menggunakan DIRECT_URL di prisma.config.ts; aplikasi menggunakan DATABASE_URL di PrismaService. Jangan tambahkan url/directUrl ke schema.prisma.
 - .env.example hanya berisi contoh. .env lokal diabaikan Git.
 - JWT_SECRET lokal sudah dibuat acak, jangan tampilkan nilainya dalam bukti.
-- DATABASE_URL, DIRECT_URL, dan GROQ_API_KEY lokal masih perlu diisi.
+- DATABASE_URL pooled, DIRECT_URL direct, dan GROQ_API_KEY sudah diisi pada .env backend yang diabaikan Git. Backend lokal saat ini terhubung ke Neon production, bukan database laptop.
 - Kedua folder berada dalam satu repositori Git lokal, dengan remote https://github.com/ranggaluthfiendi/JURNAL_MOD_15_103022400021_AAS.git.
+- Neon webpro / production sudah terhubung. Empat migrasi berhasil diterapkan, tabel tasks dan users terverifikasi.
+- Build backend/frontend, 15 unit test, 12 integration test, browser CRUD, serta parsing AI melalui Groq sudah lulus.
+- Frontend aktif: https://jurnal15-103022400021.vercel.app/login. Refresh /login menghasilkan 200, TLS 1.3.
+- Backend Render belum berhasil dibuat: API mengembalikan 402 dan meminta payment information walaupun plan free. VITE_API_URL produksi belum dipasang; login produksi belum berfungsi.
+- Bukti asli dan hasil pemeriksaan berada di output/bukti. PDF berstatus draf selama backend Render dan verifikasi produksi belum selesai.
 
 ## A. Jalankan lokal
 
-1. Buka .env di backend menggunakan editor. Isi DATABASE_URL dengan koneksi PostgreSQL lokal milikmu, dan DIRECT_URL dengan nilai yang sama. Isi GROQ_API_KEY agar fitur AI berfungsi.
+1. .env backend saat ini sudah berisi koneksi Neon dan key Groq. Jika ingin memakai PostgreSQL laptop, ganti DATABASE_URL dan DIRECT_URL ke database lokal yang telah disiapkan. Jangan tampilkan nilainya dalam screenshot.
 2. Terminal backend:
 
 ```powershell
